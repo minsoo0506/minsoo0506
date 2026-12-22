@@ -49,7 +49,7 @@ Java · Spring Boot · Spring Security · MySQL · Redis · 메인테이너 · 2
 
 - 학번 검증 회원가입과 관리자 승인 기반 가입, 로그인·로그아웃, 역할별 접근 제어를 구현했습니다.
 - 스터디 그룹 생성·수정·삭제·상태 변경과 멘토의 그룹원 추가·삭제 기능을 구현했습니다.
-- 이메일 인증과 Redis를 이용한 비밀번호 재설정, 회원 삭제 시 연관 엔티티 정리를 구현했습니다.
+- 이메일 인증 코드를 Redis에 TTL·시도 횟수 제한과 함께 저장하는 비밀번호 재설정을 구현하고, 그룹원·그룹 삭제 시 연관 데이터를 함께 정리하도록 했습니다.
 
 ### [MSG CTF](https://github.com/minsoo0506/MSG_CTF_BACK_v2.0) · CTF 대회 플랫폼
 Java · Spring Boot · MySQL · Redis · 2025.03 ~ 2025.10
