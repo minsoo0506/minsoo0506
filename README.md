@@ -37,7 +37,7 @@
 
 <h2>🚀 Featured Projects</h2>
 
-### [LinClean](https://github.com/minsoo0506/LinClean-BE-fastapi) · 피싱 URL 검사 엔진
+### [LinClean](https://github.com/403-Forb2dden/LinClean-BE-fastapi) · 피싱 URL 검사 엔진
 팀 프로젝트 · 판정 파이프라인 설계와 검증 · 2026.04 ~ 2026.06
 
 - 단축 URL·리다이렉트를 추적한 뒤 Google Safe Browsing·URLhaus 위협 DB 조회, 도메인 휴리스틱, 콘텐츠·AI 분석 결과를 합산해 safe·caution·danger로 판정하는 파이프라인을 설계했습니다.
