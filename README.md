@@ -6,12 +6,13 @@
 
 <h2>👋 About</h2>
 
-문제를 끝까지 파고들어 해결하는 과정을 즐기는 **백엔드 개발자 박민수**입니다.<br />
-**Java와 Spring Boot**로 동시성과 인증처럼 서비스의 신뢰를 지키는 서버를 만드는 데 관심이 많습니다.
+문제를 끝까지 파고들어 해결하는 과정을 즐기는 **백엔드 개발자 박민수**입니다.
 
 - 🚩 보안동아리 CTF 대회 플랫폼 **MSG CTF**에서 동시 제출 문제를 Redisson 분산 락과 비관적 락으로 해결했습니다.
 - 🎣 피싱 URL 검사 엔진 **LinClean**의 판정 파이프라인을 설계했습니다.
-- 📄 **방산안보연구실**에서 MCP 취약점 연구 논문을 발표했습니다.
+- 🎨 원데이 클래스 플랫폼 **ClassBridge**에서 JWT 인증과 강사 등록·출석·클래스 추천 기능을 개발했습니다.
+- 📄 **방산안보연구실**에서 MCP 취약점 연구 논문을 작성해 한국국방기술학회에서 발표했습니다.
+- 🛡️ 방산안보연구실에서 **CMMC 컴플라이언스 점검 툴**의 백엔드 개발을 맡았습니다.
 
 <h2>🛠️ Technical Skills</h2>
 
@@ -42,100 +43,55 @@
 
 <h2>🚀 Featured Projects</h2>
 
-<table>
-  <tr>
-    <th width="30%">프로젝트</th>
-    <th>주요 내용</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b><a href="https://github.com/minsoo0506/MSG_CTF_BACK_v2.0">MSG CTF</a></b><br />
-      <sub>CTF 대회 플랫폼<br />2025.03 ~ 2025.10</sub><br /><br />
-      <sub>Java · Spring Boot<br />MySQL · Redis</sub>
-    </td>
-    <td>
-      <ul>
-        <li>Redisson 분산 락과 비관적 락으로 동시 제출 시 점수·순위가 잘못 갱신되지 않도록 제어</li>
-        <li>무차별 제출 페널티, 대회 시각 기반 접근 제어 필터, 필터에서 JWT 자동 재발급</li>
-        <li>v2 개편: 개인전 → 팀전 전환, 팀 총점 갱신, 마일리지 결제</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b><a href="https://github.com/minsoo0506/LinClean-BE-fastapi">LinClean</a></b><br />
-      <sub>피싱 URL 검사 엔진<br />2026.04 ~ 2026.06</sub><br /><br />
-      <sub>팀 프로젝트<br />판정 파이프라인 설계·검증</sub>
-    </td>
-    <td>
-      <ul>
-        <li>단축 URL·리다이렉트 추적 → 위협 DB 조회 → 도메인 휴리스틱 → 콘텐츠·AI 분석을 합산해 safe·caution·danger 판정</li>
-        <li>사라진 페이지나 4xx 응답은 판정을 보류하고 실패 상태로 반환하도록 기준 정의</li>
-        <li>설계한 기준에 맞춰 AI 코딩 도구로 FastAPI 엔진을 구현하고, 실제 피싱 URL로 오탐 여부 검증</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b><a href="https://github.com/minsoo0506/ClassBridge-BE">ClassBridge</a></b><br />
-      <sub>원데이 클래스 플랫폼<br />2024.05 ~ 2024.07</sub><br /><br />
-      <sub>4인 팀<br />Java · Spring Boot<br />Spring Security · JPA</sub>
-    </td>
-    <td>
-      <ul>
-        <li>JWT Refresh 토큰과 로그아웃, Spring Security 인증·인가 예외 처리</li>
-        <li>공공 OpenAPI로 강사 사업자등록번호 검증, 출석·스탬프·뱃지, 맞춤 클래스 추천</li>
-        <li>H2 인메모리 DB 테스트 코드, AWS S3 프로필 이미지 업로드</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### [MSG CTF](https://github.com/minsoo0506/MSG_CTF_BACK_v2.0) · CTF 대회 플랫폼
+Java · Spring Boot · MySQL · Redis · 2025.03 ~ 2025.10
+
+- 동시에 들어온 정답 제출로 점수·순위가 잘못 갱신되지 않도록 Redisson 분산 락과 비관적 락으로 제출 처리를 제어했습니다.
+- 무차별 제출 페널티, 대회 시각 기반 접근 제어 필터, 필터에서의 JWT 자동 재발급을 구현했습니다.
+- v2 개편에서 개인전을 팀전으로 바꾸며 팀 엔티티, 팀 총점 갱신, 마일리지 결제와 결제 이력 기능을 구현했습니다.
+
+### [LinClean](https://github.com/minsoo0506/LinClean-BE-fastapi) · 피싱 URL 검사 엔진
+팀 프로젝트 · 판정 파이프라인 설계와 검증 · 2026.04 ~ 2026.06
+
+- 단축 URL·리다이렉트를 추적한 뒤 Google Safe Browsing·URLhaus 위협 DB 조회, 도메인 휴리스틱, 콘텐츠·AI 분석 결과를 합산해 safe·caution·danger로 판정하는 파이프라인을 설계했습니다.
+- 사라진 페이지나 4xx 응답은 판정을 보류하고 실패 상태로 돌려주도록 기준을 정했습니다.
+- 설계한 단계와 판정 기준에 맞춰 AI 코딩 도구로 FastAPI 엔진을 구현하고, 실제 피싱 URL로 판정 결과와 오탐 여부를 검증했습니다.
+
+### [ClassBridge](https://github.com/minsoo0506/ClassBridge-BE) · 원데이 클래스 플랫폼
+Java · Spring Boot · Spring Security · JPA · 4인 팀 · 2024.05 ~ 2024.07
+
+- JWT Refresh 토큰과 로그아웃, Spring Security 인증·인가 예외 처리를 구현했습니다.
+- 강사 등록 시 사업자등록번호를 공공 OpenAPI로 검증하고, 출석 체크와 스탬프·뱃지, 사용자 맞춤 클래스 추천을 구현했습니다.
+- H2 인메모리 DB로 테스트 코드를 작성하고, AWS S3 프로필 이미지 업로드를 구현했습니다.
 
 <h2>💼 Experience</h2>
 
-<table>
-  <tr>
-    <th width="30%">소속</th>
-    <th>주요 내용</th>
-  </tr>
-  <tr>
-    <td valign="top"><b>멜콘</b><br /><sub>제어팀 일학습병행<br />2026.08 ~ 2027.02</sub></td>
-    <td>
-      <ul>
-        <li>펌웨어 버전 변경에 맞춰 C++ 장비 펌웨어 분석·수정, 코드 분석 보고서 작성</li>
-        <li>기존 장비 SQLite 스키마를 새 통신사양서와 결합해 MariaDB로 옮기는 C# ETL 개발</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><b>방산안보연구실</b><br /><sub>학부연구원<br />2025.04 ~ 2026.02</sub></td>
-    <td>
-      <ul>
-        <li>MCP 취약점 연구 논문 한국국방기술학회 발표</li>
-        <li>CMMC 컴플라이언스 점검 툴 개발 참여</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><b>MJSEC 보안동아리</b><br /><sub>백엔드 멘토<br />2024.12 ~ 2026.03</sub></td>
-    <td>
-      <ul>
-        <li>동아리 CTF 대회 플랫폼 백엔드 개발·운영</li>
-        <li>웹 보안·리버스 엔지니어링 스터디</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### 멜콘
+**제어팀 일학습병행** · 2026.08 ~ 2027.02
+
+- 펌웨어 버전 변경에 맞춰 C++ 장비 펌웨어를 분석·수정하고, 모듈 구조와 호출 흐름을 코드 분석 보고서로 정리했습니다.
+- 기존 장비 SQLite DB에서 스키마를 추출해 새 장비 통신사양서와 결합하고, MariaDB로 옮기는 C# ETL 프로그램을 개발했습니다.
+
+### 방산안보연구실
+**학부연구원** · 2025.04 ~ 2026.02
+
+- MCP 취약점을 연구해 한국국방기술학회에서 논문을 발표했습니다.
+- CMMC 컴플라이언스 점검 툴의 백엔드 개발을 담당했습니다.
+
+### MJSEC 보안동아리
+**백엔드 멘토** · 2024.12 ~ 2026.03
+
+- 동아리 CTF 대회 플랫폼의 백엔드를 개발·운영했습니다.
+- 웹 보안과 리버스 엔지니어링을 공부했습니다.
 
 <details>
 <summary><strong>Education & Training</strong></summary>
 
-**제로베이스 백엔드 부트캠프** · 수료  
-2023.11 ~ 2024.07  
-공영 주차장 정보, 매장 테이블 예약, 공공 와이파이 정보 서비스와 원데이 클래스 플랫폼 ClassBridge를 개발했습니다.
-
-**컴퓨터공학 전공**  
-2027.02 졸업 예정
+- **제로베이스 백엔드 부트캠프** · 수료 · 2023.11 ~ 2024.07
+  - Java·Spring Boot 백엔드 과정
+  - 공영 주차장 정보, 매장 테이블 예약, 공공 와이파이 정보 서비스 개발
+  - 팀 프로젝트로 원데이 클래스 플랫폼 ClassBridge 개발
+- **컴퓨터공학 전공** · 2027.02 졸업 예정
 
 </details>
 
