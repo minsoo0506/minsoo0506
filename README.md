@@ -1,6 +1,5 @@
 <div align="center">
-<img src="./assets/workspace.gif" width="100%" alt="Animated pixel art of a developer's workspace overlooking a city at night" /><br />
-<img src="./assets/name-card.svg" width="100%" alt="Minsoo Park — Backend Software Engineer" />
+<img src="./assets/workspace.gif" width="100%" alt="Animated pixel art of a developer's workspace overlooking a city at night" />
 </div>
 
 <h2>👋 About</h2>
