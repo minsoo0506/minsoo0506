@@ -13,10 +13,10 @@
 ## 👨‍💻 About
 
 ```java
-public class Minsoo implements BackendEngineer {
-    String   focus    = "보안 서비스 백엔드";
-    String[] stack    = { "Java", "Spring Boot", "MySQL", "Redis" };
-    String[] interest = { "동시성 제어", "인증·인가", "위협 탐지" };
+class Minsoo implements BackendEngineer {
+  String focus = "보안 서비스 백엔드";
+  String[] stack = { "Java", "Spring", "MySQL", "Redis" };
+  String[] interest = { "동시성", "인증·인가", "보안" };
 }
 ```
 
