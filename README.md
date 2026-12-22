@@ -1,44 +1,86 @@
-<h1 align="center">Hi 👋, I'm Minsoo Park</h1>
-<h3 align="center">문제를 끝까지 파고들어 해결하는 과정을 즐기는 백엔드 개발자입니다</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:2f6f3e&height=200&section=header&text=Minsoo%20Park&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Backend%20Developer&descAlignY=60&descSize=20" width="100%" alt="Minsoo Park · Backend Developer" />
 
-- 🔭 보안동아리 CTF 대회 플랫폼 **[MSG CTF](https://github.com/minsoo0506/MSG_CTF_BACK_v2.0)** 백엔드를 개발했습니다
-- 🎣 피싱 URL 검사 엔진 **[LinClean](https://github.com/minsoo0506/LinClean-BE-fastapi)** 의 판정 파이프라인을 설계했습니다
-- 🎨 원데이 클래스 플랫폼 **[ClassBridge](https://github.com/minsoo0506/ClassBridge-BE)** 에서 회원·인증을 맡았습니다
-- 📄 **MCP 취약점 연구** 논문을 한국국방기술학회에서 발표했습니다
-- 💬 **동시성 제어, JWT 인증, Spring Security** 에 대해 이야기하는 걸 좋아합니다
-- 📫 **mspark010506@gmail.com**
+<div align="center">
 
-<h3 align="left">Experience:</h3>
+### 문제를 끝까지 파고들어 해결하는 과정을 즐기는 백엔드 개발자입니다
 
-- 💼 **멜콘** 제어팀 · 일학습병행 &nbsp;<sub>2026.08 ~ 2027.02</sub><br />C++ 장비 펌웨어 분석·수정, C# 장비 DB 스키마 이관 ETL 개발
-- 🔬 **방산안보연구실** · 학부연구원 &nbsp;<sub>2025.04 ~ 2026.02</sub><br />MCP 취약점 연구 논문 발표, CMMC 컴플라이언스 점검 툴 개발 참여
-- 🛡️ **MJSEC 보안동아리** · 백엔드 멘토 &nbsp;<sub>2024.12 ~ 2026.03</sub><br />CTF 대회 플랫폼 백엔드 개발, 리버스 엔지니어링·보안 스터디
-- 🎓 **제로베이스 백엔드 부트캠프** · 수료 &nbsp;<sub>2023.11 ~ 2024.07</sub><br />Java·Spring Boot 백엔드 과정, 팀 프로젝트 ClassBridge 개발
+📫 mspark010506@gmail.com
 
-<h3 align="left">Certifications:</h3>
+</div>
 
-- 📜 **정보처리기사** &nbsp;<sub>2026.12 · 한국산업인력공단</sub>
+<br />
 
-<h3 align="left">Languages and Tools:</h3>
+<h3 align="center">🙋 About Me</h3>
 
-**Languages**<br />
-<a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-<a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-<a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/></a>
+<p align="center">
+🔭 보안동아리 CTF 대회 플랫폼 <a href="https://github.com/minsoo0506/MSG_CTF_BACK_v2.0"><b>MSG CTF</b></a> 백엔드 개발<br />
+🎣 피싱 URL 검사 엔진 <a href="https://github.com/minsoo0506/LinClean-BE-fastapi"><b>LinClean</b></a> 판정 파이프라인 설계<br />
+🎨 원데이 클래스 플랫폼 <a href="https://github.com/minsoo0506/ClassBridge-BE"><b>ClassBridge</b></a> 회원·인증 담당<br />
+📄 <b>MCP 취약점 연구</b> 논문 한국국방기술학회 발표
+</p>
 
-**Framework**<br />
-<a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="spring" width="40" height="40"/></a>
+<br />
 
-**Database**<br />
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/></a>
-<a href="https://mariadb.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" alt="mariadb" width="40" height="40"/></a>
-<a href="https://redis.io" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="redis" width="40" height="40"/></a>
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/></a>
+<h3 align="center">🛠 Tech Stack</h3>
 
-**Tools**<br />
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/></a>
+<table align="center">
+  <tr>
+    <td align="center"><b>Language</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="40" height="40" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Framework</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring" width="40" height="40" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Database</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" alt="MariaDB" width="40" height="40" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" width="40" height="40" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40" />
+    </td>
+  </tr>
+</table>
 
+<br />
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=minsoo0506&show_icons=true&locale=en" alt="minsoo0506" /></p>
+<h3 align="center">💼 Experience</h3>
+
+<table align="center">
+  <tr><th>기간</th><th>소속</th><th>내용</th></tr>
+  <tr><td>2026.08 ~ 2027.02</td><td><b>멜콘</b><br />제어팀 일학습병행</td><td>C++ 장비 펌웨어 분석·수정<br />C# 장비 DB 스키마 이관 ETL 개발</td></tr>
+  <tr><td>2025.04 ~ 2026.02</td><td><b>방산안보연구실</b><br />학부연구원</td><td>MCP 취약점 연구 논문 발표<br />CMMC 컴플라이언스 점검 툴 개발 참여</td></tr>
+  <tr><td>2024.12 ~ 2026.03</td><td><b>MJSEC 보안동아리</b><br />백엔드 멘토</td><td>CTF 대회 플랫폼 백엔드 개발<br />리버스 엔지니어링·보안 스터디</td></tr>
+  <tr><td>2023.11 ~ 2024.07</td><td><b>제로베이스 부트캠프</b><br />백엔드 과정 수료</td><td>Java·Spring Boot 백엔드 과정<br />팀 프로젝트 ClassBridge 개발</td></tr>
+</table>
+
+<br />
+
+<h3 align="center">📜 Certifications</h3>
+
+<p align="center"><b>정보처리기사</b> · 2026.12 · 한국산업인력공단</p>
+
+<br />
+
+<h3 align="center">📊 GitHub Stats</h3>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=minsoo0506&show_icons=true&theme=transparent&hide_border=true&locale=en" alt="GitHub Stats" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:2f6f3e&height=120&section=footer" width="100%" alt="" />
