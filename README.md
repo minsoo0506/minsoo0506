@@ -6,9 +6,9 @@
 
 <h2>👋 About</h2>
 
-I'm a **backend developer** who enjoys digging into a problem until it's solved, working mainly with **Java and Spring Boot**. I built the backend of **MSG CTF**, a CTF competition platform for the MJSEC security club, handling concurrent flag submissions with Redisson distributed locks and pessimistic locks, and designed the verdict pipeline of **LinClean**, a phishing URL inspection engine.
+문제를 끝까지 파고들어 해결하는 과정을 즐기는 **백엔드 개발자**입니다. 주로 **Java와 Spring Boot**로 개발합니다. 보안동아리 MJSEC의 CTF 대회 플랫폼 **MSG CTF** 백엔드를 개발하며 Redisson 분산 락과 비관적 락으로 동시 제출을 처리했고, 피싱 URL 검사 엔진 **LinClean**의 판정 파이프라인을 설계했습니다.
 
-At the **Defense Security Lab**, I researched MCP vulnerabilities and contributed to a CMMC compliance tool. I'm interested in building backend services for security products.
+**방산안보연구실**에서는 MCP 취약점을 연구해 논문을 발표했고, CMMC 컴플라이언스 점검 툴 개발에 참여했습니다. 보안 서비스의 백엔드를 만드는 일에 관심이 많습니다.
 
 <h2>🛠️ Technical Skills</h2>
 
@@ -39,63 +39,63 @@ At the **Defense Security Lab**, I researched MCP vulnerabilities and contribute
 
 <h2>🚀 Featured Projects</h2>
 
-### [MSG CTF](https://github.com/minsoo0506/MSG_CTF_BACK_v2.0) · CTF competition platform
-Java · Spring Boot · MySQL · Redis · Mar 2025 – Oct 2025
+### [MSG CTF](https://github.com/minsoo0506/MSG_CTF_BACK_v2.0) · CTF 대회 플랫폼
+Java · Spring Boot · MySQL · Redis · 2025.03 ~ 2025.10
 
-- Protected score and leaderboard updates from concurrent flag submissions with Redisson distributed locks and pessimistic locks.
-- Implemented brute-force submission penalties, a time-based access control filter for the competition window, and automatic JWT reissue in the filter chain.
-- Converted the individual mode into a team mode in v2: team entities with hypersistence-utils JSON types, team score updates, and mileage payments with payment history.
+- 동시에 들어온 정답 제출로 점수·순위가 잘못 갱신되지 않도록 Redisson 분산 락과 비관적 락으로 제출 처리를 제어했습니다.
+- 무차별 제출 페널티, 대회 시각 기반 접근 제어 필터, 필터에서의 JWT 자동 재발급을 구현했습니다.
+- v2 개편에서 개인전을 팀전으로 바꾸며 팀 엔티티, 팀 총점 갱신, 마일리지 결제와 결제 이력 기능을 구현했습니다.
 
-### [LinClean](https://github.com/minsoo0506/LinClean-BE-fastapi) · Phishing URL inspection engine
-Team project · Verdict pipeline design and verification · Apr 2026 – Jun 2026
+### [LinClean](https://github.com/minsoo0506/LinClean-BE-fastapi) · 피싱 URL 검사 엔진
+팀 프로젝트 · 판정 파이프라인 설계와 검증 · 2026.04 ~ 2026.06
 
-- Designed a pipeline that resolves short URLs and redirects, then combines Google Safe Browsing and URLhaus lookups, domain heuristics, and content/AI analysis into a safe, caution, or danger verdict.
-- Defined failure handling so that missing pages and 4xx responses return a failure state instead of a verdict.
-- Implemented the FastAPI engine with AI coding tools based on the designed stages and criteria, and verified verdicts and false positives with real phishing URLs.
+- 단축 URL·리다이렉트를 추적한 뒤 Google Safe Browsing·URLhaus 위협 DB 조회, 도메인 휴리스틱, 콘텐츠·AI 분석 결과를 합산해 safe·caution·danger로 판정하는 파이프라인을 설계했습니다.
+- 사라진 페이지나 4xx 응답은 판정을 보류하고 실패 상태로 돌려주도록 기준을 정했습니다.
+- 설계한 단계와 판정 기준에 맞춰 AI 코딩 도구로 FastAPI 엔진을 구현하고, 실제 피싱 URL로 판정 결과와 오탐 여부를 검증했습니다.
 
-### [ClassBridge](https://github.com/minsoo0506/ClassBridge-BE) · One-day class platform
-Java · Spring Boot · Spring Security · JPA · 4-person team · May 2024 – Jul 2024
+### [ClassBridge](https://github.com/minsoo0506/ClassBridge-BE) · 원데이 클래스 플랫폼
+Java · Spring Boot · Spring Security · JPA · 4인 팀 · 2024.05 ~ 2024.07
 
-- Implemented sign-up and authentication with JWT refresh tokens, logout, and Spring Security exception handling.
-- Verified instructor business registration numbers via a public OpenAPI, and built attendance, stamps, badges, and class recommendations.
-- Wrote tests with an H2 in-memory database and implemented profile image upload to AWS S3.
+- JWT Refresh 토큰과 로그아웃, Spring Security 인증·인가 예외 처리를 구현했습니다.
+- 강사 등록 시 사업자등록번호를 공공 OpenAPI로 검증하고, 출석 체크와 스탬프·뱃지, 사용자 맞춤 클래스 추천을 구현했습니다.
+- H2 인메모리 DB로 테스트 코드를 작성하고, AWS S3 프로필 이미지 업로드를 구현했습니다.
 
 <h2>💼 Experience</h2>
 
-### Melcon
-**Work-Study Trainee, Control Team** · Aug 2026 – Feb 2027
+### 멜콘
+**제어팀 일학습병행** · 2026.08 ~ 2027.02
 
-- Analyzed and modified C++ equipment firmware across a version change, documenting module structure and call flow in code analysis reports.
-- Built a C# ETL program that extracts SQLite schemas from existing equipment and combines them with the new communication specification for migration to MariaDB.
+- 펌웨어 버전 변경에 맞춰 C++ 장비 펌웨어를 분석·수정하고, 모듈 구조와 호출 흐름을 코드 분석 보고서로 정리했습니다.
+- 기존 장비 SQLite DB에서 스키마를 추출해 새 장비 통신사양서와 결합하고, MariaDB로 옮기는 C# ETL 프로그램을 개발했습니다.
 
-### Defense Security Lab
-**Undergraduate Researcher** · Apr 2025 – Feb 2026
+### 방산안보연구실
+**학부연구원** · 2025.04 ~ 2026.02
 
-- Conducted MCP vulnerability research; published and presented the findings at the Korean Institute of Defense Technology.
-- Contributed to the development of a CMMC compliance tool.
+- MCP 취약점을 연구해 한국국방기술학회에서 논문을 발표했습니다.
+- CMMC 컴플라이언스 점검 툴 개발에 참여했습니다.
 
-### MJSEC
-**Backend Mentor · Security Club Member** · Dec 2024 – Mar 2026
+### MJSEC 보안동아리
+**백엔드 멘토** · 2024.12 ~ 2026.03
 
-- Built and maintained the backend of the club's CTF platform.
-- Studied web security and reverse engineering.
+- 동아리 CTF 대회 플랫폼의 백엔드를 개발·운영했습니다.
+- 웹 보안과 리버스 엔지니어링을 공부했습니다.
 
 <details>
 <summary><strong>Education & Training</strong></summary>
 
-**Zero-Base · Backend Development Bootcamp** · Completed  
-Nov 2023 – Jul 2024  
-Projects included parking information, table reservations, public Wi-Fi information, and a one-day class platform.
+**제로베이스 백엔드 부트캠프** · 수료  
+2023.11 ~ 2024.07  
+공영 주차장 정보, 매장 테이블 예약, 공공 와이파이 정보 서비스와 원데이 클래스 플랫폼 ClassBridge를 개발했습니다.
 
-**Computer Engineering**  
-Graduating Feb 2027.
+**컴퓨터공학 전공**  
+2027.02 졸업 예정
 
 </details>
 
 <h2>📜 Certifications</h2>
 
-**Engineer Information Processing** (정보처리기사) · Dec 2026  
-HRD Korea
+**정보처리기사** · 2026.12  
+한국산업인력공단
 
 <div align="center">
 
