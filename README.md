@@ -62,11 +62,11 @@
 <h3 align="center">💼 Experience</h3>
 
 <table align="center">
-  <tr><th>기간</th><th>소속</th><th>내용</th></tr>
-  <tr><td>2026.08 ~ 2027.02</td><td><b>멜콘</b><br />제어팀 일학습병행</td><td>C++ 장비 펌웨어 분석·수정<br />C# 장비 DB 스키마 이관 ETL 개발</td></tr>
-  <tr><td>2025.04 ~ 2026.02</td><td><b>방산안보연구실</b><br />학부연구원</td><td>MCP 취약점 연구 논문 발표<br />CMMC 컴플라이언스 점검 툴 개발 참여</td></tr>
-  <tr><td>2024.12 ~ 2026.03</td><td><b>MJSEC 보안동아리</b><br />백엔드 멘토</td><td>CTF 대회 플랫폼 백엔드 개발<br />리버스 엔지니어링·보안 스터디</td></tr>
-  <tr><td>2023.11 ~ 2024.07</td><td><b>제로베이스 부트캠프</b><br />백엔드 과정 수료</td><td>Java·Spring Boot 백엔드 과정<br />팀 프로젝트 ClassBridge 개발</td></tr>
+  <tr><th>소속</th><th>내용</th></tr>
+  <tr><td><b>멜콘</b><br /><sub>2026.08 ~ 2027.02</sub></td><td>제어팀 일학습병행<br /><sub>C++ 펌웨어 분석·수정, C# DB 이관 ETL</sub></td></tr>
+  <tr><td><b>방산안보연구실</b><br /><sub>2025.04 ~ 2026.02</sub></td><td>학부연구원<br /><sub>MCP 취약점 논문 발표, CMMC 툴 개발 참여</sub></td></tr>
+  <tr><td><b>MJSEC</b><br /><sub>2024.12 ~ 2026.03</sub></td><td>보안동아리 백엔드 멘토<br /><sub>CTF 대회 플랫폼 백엔드 개발</sub></td></tr>
+  <tr><td><b>제로베이스</b><br /><sub>2023.11 ~ 2024.07</sub></td><td>백엔드 부트캠프 수료<br /><sub>Java·Spring Boot, 팀 프로젝트 ClassBridge</sub></td></tr>
 </table>
 
 <br />
