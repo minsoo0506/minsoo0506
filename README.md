@@ -1,5 +1,4 @@
 <div align="center">
-<img src="./assets/terminal-bar.svg" width="100%" alt="minsoo@dev: ~/profile" /><br />
 <img src="./assets/workspace.gif" width="100%" alt="Animated pixel art of a developer's workspace overlooking a city at night" /><br />
 <img src="./assets/identity.svg" width="100%" alt="Minsoo Park — Backend Software Engineer" />
 </div>
@@ -7,6 +6,8 @@
 <h2>👋 About</h2>
 
 > 문제를 끝까지 파고들어 해결하는 과정을 즐기는 개발자 **박민수**입니다.
+
+<br />
 
 <h2>🛠️ Technical Skills</h2>
 
@@ -37,12 +38,12 @@
 
 <h2>🚀 Featured Projects</h2>
 
-### [MSG CTF](https://github.com/minsoo0506/MSG_CTF_BACK_v2.0) · CTF 대회 플랫폼
-Java · Spring Boot · MySQL · Redis · 2025.03 ~ 2025.10
+### [LinClean](https://github.com/minsoo0506/LinClean-BE-fastapi) · 피싱 URL 검사 엔진
+팀 프로젝트 · 판정 파이프라인 설계와 검증 · 2026.04 ~ 2026.06
 
-- 동시에 들어온 정답 제출로 점수·순위가 잘못 갱신되지 않도록 Redisson 분산 락과 비관적 락으로 제출 처리를 제어했습니다.
-- 무차별 제출 페널티, 대회 시각 기반 접근 제어 필터, 필터에서의 JWT 자동 재발급을 구현했습니다.
-- v2 개편에서 개인전을 팀전으로 바꾸며 팀 엔티티, 팀 총점 갱신, 마일리지 결제와 결제 이력 기능을 구현했습니다.
+- 단축 URL·리다이렉트를 추적한 뒤 Google Safe Browsing·URLhaus 위협 DB 조회, 도메인 휴리스틱, 콘텐츠·AI 분석 결과를 합산해 safe·caution·danger로 판정하는 파이프라인을 설계했습니다.
+- 사라진 페이지나 4xx 응답은 판정을 보류하고 실패 상태로 돌려주도록 기준을 정했습니다.
+- 설계한 단계와 판정 기준에 맞춰 AI 코딩 도구로 FastAPI 엔진을 구현하고, 실제 피싱 URL로 판정 결과와 오탐 여부를 검증했습니다.
 
 ### [MJSEC LMS](https://github.com/minsoo0506/MJSEC_LMS_BACK) · 동아리 과제·스터디 관리 플랫폼
 Java · Spring Boot · Spring Security · MySQL · Redis · 메인테이너 · 2025.07 ~ 2026.03
@@ -51,12 +52,12 @@ Java · Spring Boot · Spring Security · MySQL · Redis · 메인테이너 · 2
 - 스터디 그룹 생성·수정·삭제·상태 변경과 멘토의 그룹원 추가·삭제 기능을 구현했습니다.
 - 이메일 인증과 Redis를 이용한 비밀번호 재설정, 회원 삭제 시 연관 엔티티 정리를 구현했습니다.
 
-### [LinClean](https://github.com/minsoo0506/LinClean-BE-fastapi) · 피싱 URL 검사 엔진
-팀 프로젝트 · 판정 파이프라인 설계와 검증 · 2026.04 ~ 2026.06
+### [MSG CTF](https://github.com/minsoo0506/MSG_CTF_BACK_v2.0) · CTF 대회 플랫폼
+Java · Spring Boot · MySQL · Redis · 2025.03 ~ 2025.10
 
-- 단축 URL·리다이렉트를 추적한 뒤 Google Safe Browsing·URLhaus 위협 DB 조회, 도메인 휴리스틱, 콘텐츠·AI 분석 결과를 합산해 safe·caution·danger로 판정하는 파이프라인을 설계했습니다.
-- 사라진 페이지나 4xx 응답은 판정을 보류하고 실패 상태로 돌려주도록 기준을 정했습니다.
-- 설계한 단계와 판정 기준에 맞춰 AI 코딩 도구로 FastAPI 엔진을 구현하고, 실제 피싱 URL로 판정 결과와 오탐 여부를 검증했습니다.
+- 동시에 들어온 정답 제출로 점수·순위가 잘못 갱신되지 않도록 Redisson 분산 락과 비관적 락으로 제출 처리를 제어했습니다.
+- 무차별 제출 페널티, 대회 시각 기반 접근 제어 필터, 필터에서의 JWT 자동 재발급을 구현했습니다.
+- v2 개편에서 개인전을 팀전으로 바꾸며 팀 엔티티, 팀 총점 갱신, 마일리지 결제와 결제 이력 기능을 구현했습니다.
 
 ### [ClassBridge](https://github.com/minsoo0506/ClassBridge-BE) · 원데이 클래스 플랫폼
 Java · Spring Boot · Spring Security · JPA · 4인 팀 · 2024.05 ~ 2024.07
